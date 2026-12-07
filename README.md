@@ -21,7 +21,7 @@ Focused on **Hydrology, Open-Channel Hydraulics, GeoAI, Remote Sensing, and Open
 | :--- | :--- | :--- | :--- |
 | **[Hydro-Resource-Hub](https://github.com/Apurv-Bharadiya/Hydro-Resource-Hub)** | Open-source software, public datasets, HEC-RAS Master Guide, and computational templates for Water Resources Engineering. | Python, Jupyter, QML, MkDocs | Zenodo DOI (`10.5281/zenodo.19315068`), GitHub Pages |
 | **[HydraLab-3D-Hydraulic-Jump-Simulator](https://github.com/Apurv-Bharadiya/HydraLab-3D-Hydraulic-Jump-Simulator)** | Interactive 3D Open-Channel & Hydraulic Jump Simulator featuring USBR stilling basins, Lagrangian dye tracers, and multi-geometry flumes. | TypeScript, React 19, Three.js, R3F, Tailwind | Real-time 3D hydraulics |
-| **[hydro-ai](https://github.com/Apurv-Bharadiya/hydro-ai)** | *[Replace with a 1-sentence summary of what hydro-ai predicts or automates.]* | Python | AI for hydrology |
+| **[hydro-ai](https://github.com/Apurv-Bharadiya/hydro-ai)** | Hybrid RAG + Web-Search AI Assistant for Water Resources Engineering powered by Streamlit, FAISS, Tavily, and NVIDIA Gemma 4. | Python | AI for hydrology |
 
 ## Technical Stack
 - **Hydraulics & Hydrology:** HEC-RAS, Open-Channel Hydraulics, Watershed & Flood Modeling
