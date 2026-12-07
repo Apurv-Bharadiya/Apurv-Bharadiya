@@ -4,10 +4,10 @@
 Focused on **Hydrology, Open-Channel Hydraulics, GeoAI, Remote Sensing, and Open-Source Computational Tools**.
 
 <p>
-  <a href="https://orcid.org/0009-0009-1556-0899"><img src="https://img.shields.io/static/v1?label=ORCID&message=0009-0009-1556-0899&color=A6CE39&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://scholar.google.com/citations?hl=en&user=_5eaeHAAAAAJ"><img src="https://img.shields.io/static/v1?label=Google%20Scholar&message=Profile&color=4285F4&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
-  <a href="https://www.researchgate.net/profile/Apurv-Bharadiya?ev=hdr_xprf"><img src="https://img.shields.io/static/v1?label=ResearchGate&message=Profile&color=00CCBB&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
-  <a href="https://www.linkedin.com/in/apurv-bharadiya"><img src="https://img.shields.io/static/v1?label=LinkedIn&message=apurv-bharadiya&color=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0009-1556-0899"><img src="https://img.shields.io/badge/ORCID-0009--0009--1556--0899-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://scholar.google.com/citations?hl=en&user=_5eaeHAAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://www.researchgate.net/profile/Apurv-Bharadiya?ev=hdr_xprf"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
+  <a href="https://www.linkedin.com/in/apurv-bharadiya"><img src="https://img.shields.io/badge/LinkedIn-apurv--bharadiya-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ## Research & Engineering Focus
