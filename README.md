@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Apurv Bharadiya 👋
 
-<!--
-**Apurv-Bharadiya/Apurv-Bharadiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.E. Scholar in Water Resources Engineering** at **L.D. College of Engineering (LDCE), Ahmedabad**  
+Focused on **Hydrology, Open-Channel Hydraulics, GeoAI, Remote Sensing, and Open-Source Computational Tools**.
 
-Here are some ideas to get you started:
+[[https://img.shields.io/badge/ORCID-0009--0009--1556--0899-A6CE39?style=flat&logo=orcid&logoColor=white]](https://orcid.org/0009-0009-1556-0899)
+[[https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white]](https://scholar.google.com/citations?hl=en&user=_5eaeHAAAAAJ)
+[[https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat&logo=researchgate&logoColor=white]](https://www.researchgate.net/profile/Apurv-Bharadiya?ev=hdr_xprf)
+[[https://img.shields.io/badge/LinkedIn-apurv--bharadiya-0A66C2?style=flat&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/apurv-bharadiya)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research & Engineering Focus
+- **Urban Flood Susceptibility & Risk Mapping:** Combining Sentinel-1 SAR, Google Earth Engine, GIS conditioning factors, and spatially validated Machine Learning (XGBoost, Random Forest).
+- **Hydraulic & Hydrological Modeling:** Open-channel flow, HEC-RAS workflows, watershed analysis, and reproducible Python/Jupyter pipelines.
+- **Interactive Engineering Visualization:** Browser-based 3D hydraulic simulations using React and Three.js.
+
+## Featured Projects
+
+| Project | Description | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[Hydro-Resource-Hub](https://github.com/Apurv-Bharadiya/Hydro-Resource-Hub)** | Open-source software, public datasets, HEC-RAS Master Guide, and computational templates for Water Resources Engineering. | Python, Jupyter, QML, MkDocs | Zenodo DOI (`10.5281/zenodo.19315068`), GitHub Pages |
+| **[HydraLab-3D-Hydraulic-Jump-Simulator](https://github.com/Apurv-Bharadiya/HydraLab-3D-Hydraulic-Jump-Simulator)** | Interactive 3D Open-Channel & Hydraulic Jump Simulator featuring USBR stilling basins, Lagrangian dye tracers, and multi-geometry flumes. | TypeScript, React 19, Three.js, R3F, Tailwind | Real-time 3D hydraulics |
+| **[hydro-ai](https://github.com/Apurv-Bharadiya/hydro-ai)** | *[Replace with a 1-sentence summary of what hydro-ai predicts or automates.]* | Python | AI for hydrology |
+
+## Technical Stack
+- **Hydraulics & Hydrology:** HEC-RAS, Open-Channel Hydraulics, Watershed & Flood Modeling
+- **Geospatial & Remote Sensing:** QGIS, Google Earth Engine (GEE), Sentinel-1 SAR, GDAL/Rasterio
+- **Data Science & ML:** Python, Jupyter, scikit-learn, XGBoost, Pandas, NumPy
+- **Web & Visualization:** TypeScript, React, Three.js / React Three Fiber, MkDocs, GitHub Actions
+
+## Collaboration
+Open to research collaborations, open-source water-resources tooling, and GeoAI / flood-risk engineering opportunities. Feel free to connect via LinkedIn or open an issue on any repository.
