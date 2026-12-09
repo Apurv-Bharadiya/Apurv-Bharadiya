@@ -11,7 +11,7 @@ Focused on **Hydrology, Open-Channel Hydraulics, GeoAI, Remote Sensing, and Open
 </p>
 
 ## Research & Engineering Focus
-- **Urban Flood Susceptibility & Risk Mapping:** Combining Sentinel-1 SAR, Google Earth Engine, GIS conditioning factors, and spatially validated Machine Learning (XGBoost, Random Forest).
+- **Urban Flood Susceptibility & Risk Mapping:** Combining Sentinel-1 SAR, Google Earth Engine, GIS conditioning factors, iterative VIF screening, and spatially validated Machine Learning (XGBoost, Random Forest, SHAP).
 - **Hydraulic & Hydrological Modeling:** Open-channel flow, USACE HEC-RAS 2D `.hdf` post-processing, stage–discharge rating-curve calibration, NRCS TR-55 watershed analysis, and reproducible Python/Jupyter pipelines.
 - **Interactive Engineering Visualization:** Browser-based 3D hydraulic simulations and interactive hydrologic workbenches using React, TypeScript, and Three.js.
 
@@ -19,19 +19,19 @@ Focused on **Hydrology, Open-Channel Hydraulics, GeoAI, Remote Sensing, and Open
 
 | Project | Description | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **[HydroRAS-Kit](https://github.com/Apurv-Bharadiya/HydroRAS-Kit)** | Python API & CLI toolkit for USACE HEC-RAS 2D `.hdf` post-processing, Depth × Velocity flood hazard classification, and stage–discharge rating-curve fitting. | Python, h5py, SciPy, Pandas, Matplotlib | Zenodo DOI ([`10.5281/zenodo.25002180`](https://doi.org/10.5281/zenodo.25002180)), Passing CI, `CITATION.cff`, `v1.0.0` |
-| **[urban-flood-susceptibility-geoai](https://github.com/Apurv-Bharadiya/urban-flood-susceptibility-geoai)** | Reusable GeoAI & Sentinel-1 SAR framework for urban flood susceptibility with VIF screening and 2 km Spatial Block CV. | Python, GEE, XGBoost, scikit-learn | Passing CI, `CITATION.cff`, `v1.0.1` |
+| **[HydroRAS-Kit](https://github.com/Apurv-Bharadiya/HydroRAS-Kit)** | Python API & CLI toolkit for USACE HEC-RAS 2D `.hdf` post-processing, Depth × Velocity flood hazard classification, and stage–discharge rating-curve fitting. | Python, h5py, SciPy, Pandas, Matplotlib | Zenodo DOI ([`10.5281/zenodo.25002180`](https://doi.org/10.5281/zenodo.25002180)), Passing CI, `v1.0.0` |
+| **[urban-flood-susceptibility-geoai](https://github.com/Apurv-Bharadiya/urban-flood-susceptibility-geoai)** | Reusable GeoAI & Sentinel-1 SAR framework for urban flood susceptibility with iterative VIF screening, 2 km Spatial Block CV, and TreeSHAP explainability. | Python, GEE, XGBoost, scikit-learn, SHAP | [Technical Note PDF](https://doi.org/10.5281/zenodo.25004670), [Open in Colab](https://colab.research.google.com/github/Apurv-Bharadiya/urban-flood-susceptibility-geoai/blob/main/notebooks/demo_geoai_pipeline.ipynb), `v1.1.0` |
 | **[HydroEarth-Explorer](https://github.com/Apurv-Bharadiya/HydroEarth-Explorer)** | Public Google Earth Engine watershed & flood intelligence web app (CHIRPS, Sentinel-1 SAR, HydroBASINS L7, SRTM/TWI, JRC Water). | Google Earth Engine, JavaScript | [Live GEE App](https://apurv44-wre.projects.earthengine.app/view/hydroearth-explorer), `v1.0.0` |
 | **[HydroRunoff-Lab](https://github.com/Apurv-Bharadiya/HydroRunoff-Lab)** | Enterprise NRCS TR-55 SCS-CN rainfall-runoff, unit hydrograph & Rational Method workbench with scenario comparison and A4 PDF reports. | TypeScript, React, Tailwind, Recharts, Vitest | [Live App](https://apurv-bharadiya.github.io/HydroRunoff-Lab/), Automated CI/CD |
-| **[HydraLab-3D-Hydraulic-Jump-Simulator](https://github.com/Apurv-Bharadiya/HydraLab-3D-Hydraulic-Jump-Simulator)** | Interactive 3D Open-Channel & Hydraulic Jump Simulator featuring USBR stilling basins, Lagrangian dye tracers, and multi-geometry flumes. | TypeScript, React 19, Three.js, R3F, Tailwind | Real-time 3D hydraulics |
+| **[HydraLab-3D-Hydraulic-Jump-Simulator](https://github.com/Apurv-Bharadiya/HydraLab-3D-Hydraulic-Jump-Simulator)** | Interactive 3D Open-Channel & Hydraulic Jump Simulator featuring USBR stilling basins, Lagrangian dye tracers, and multi-geometry flumes. | TypeScript, React 19, Three.js, R3F, Tailwind | [Live 3D App](https://apurv-bharadiya.github.io/HydraLab-3D-Hydraulic-Jump-Simulator/), Zenodo DOI ([`10.5281/zenodo.24976221`](https://doi.org/10.5281/zenodo.24976221)) |
 | **[Hydro-Resource-Hub](https://github.com/Apurv-Bharadiya/Hydro-Resource-Hub)** | Open-source software, public datasets, HEC-RAS Master Guide, and computational templates for Water Resources Engineering. | Python, Jupyter, QML, MkDocs | Zenodo DOI ([`10.5281/zenodo.19315068`](https://doi.org/10.5281/zenodo.19315068)), GitHub Pages |
 | **[hydro-ai](https://github.com/Apurv-Bharadiya/hydro-ai)** | Hybrid RAG + Web-Search AI Assistant for Water Resources Engineering powered by Streamlit, FAISS, Tavily, and NVIDIA Gemma 4. | Python | AI for hydrology |
 
 ## Technical Stack
 - **Hydraulics & Hydrology:** USACE HEC-RAS 1D/2D (`.hdf`), Open-Channel Hydraulics, NRCS TR-55, Rating Curves, Watershed & Flood Modeling
 - **Geospatial & Remote Sensing:** QGIS, Google Earth Engine (GEE), Sentinel-1 SAR, CHIRPS, HydroSHEDS, GDAL/Rasterio
-- **Data Science & ML:** Python, Jupyter, scikit-learn, XGBoost, SciPy, h5py, Pandas, NumPy, Matplotlib, pytest
+- **Data Science & ML:** Python, Jupyter, scikit-learn, XGBoost, SHAP, SciPy, h5py, Pandas, NumPy, Matplotlib, pytest
 - **Web & Visualization:** TypeScript, React, Three.js / React Three Fiber, Recharts, Tailwind CSS, Vitest, MkDocs, GitHub Actions
 
 ## Collaboration
-Open to research collaborations, open-source water-resources tooling, and GeoAI / flood-risk engineering opportunities. Feel free to connect via [LinkedIn](https://www.linkedin.com/in/apurv-bharadiya) or open an issue on any repository.
+Open to research collaborations, open-source water-resources tooling, and GeoAI / flood-risk engineering opportunities. Feel free to connect via LinkedIn or open an issue on any repository.
