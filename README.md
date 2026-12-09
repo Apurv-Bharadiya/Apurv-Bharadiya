@@ -8,6 +8,7 @@ Focused on **Hydrology, Open-Channel Hydraulics, GeoAI, Remote Sensing, and Open
   <a href="https://scholar.google.com/citations?hl=en&user=_5eaeHAAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://www.researchgate.net/profile/Apurv-Bharadiya?ev=hdr_xprf"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
   <a href="https://www.linkedin.com/in/apurv-bharadiya"><img src="https://img.shields.io/badge/LinkedIn-apurv--bharadiya-0A66C2?style=flat" alt="LinkedIn" /></a>
+ <a href="https://apurv-bharadiya.github.io/"><img src="https://img.shields.io/badge/Portfolio-apurv--bharadiya.github.io-06B6D4?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ## Research & Engineering Focus
